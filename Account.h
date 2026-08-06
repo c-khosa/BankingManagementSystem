@@ -9,6 +9,7 @@ class Account{
         int getAcoountNumber()const;
         double getBalance()const;
         void deposit(double amount);
+        bool withdraw(double amount);
 
 
         private:
