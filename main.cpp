@@ -1,6 +1,18 @@
 #include<iostream>
+#include"Account.h"
+
 int main(){
     int choice;
+    double deposite;
+    Account firstAccount("Charanpreet",101,500.00);
+    std::cout<<"Customer: "<<firstAccount.getCustomerName()<<std::endl;
+    std::cout<<"Account Number: "<<firstAccount.getAcoountNumber()<<std::endl;
+    std::cout<<"Balance: "<<firstAccount.getBalance()<<std::endl;
+    
+
+
+
+
 
     
     std::cout<<"-----------------------------"<<std::endl;
@@ -19,7 +31,13 @@ int main(){
         std::cout<<"Create Account Selected"<<std::endl;
     }
     else if(choice==2){
-        std::cout<<"Deposit Amount Selected"<<std::endl;
+        // std::cout<<"Deposit Amount Selected"<<std::endl;
+       std::cout<<"Enter deposit amount: $";
+       std::cin>>deposite;
+       firstAccount.deposit(deposite);
+
+
+       std::cout<<"Update balance: $"<<firstAccount.getBalance()<<std::endl;
     }
     else if(choice==3){
         std::cout<<"Withdraw Amount Selected"<<std::endl;
